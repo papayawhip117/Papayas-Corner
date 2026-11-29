@@ -18,7 +18,7 @@ export const games = [
     status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
     featured: true,
     released: '2026-11-27',
-    version: '1.0.0',
+    version: '1.0.1',
     thumbnail: '/games/sleepy-kitty/sunset.png',
     cover: '/games/sleepy-kitty/sunset.png',
     screenshots: [
@@ -31,11 +31,12 @@ export const games = [
       { where: 'Window', keys: 'Click the window to pick the season, weather and time of day' },
       { where: 'Laptop', keys: 'Click the laptop on the desk to choose your kitty’s coat' },
       { where: 'Lamp', keys: 'Click the lamp to turn it on or off' },
-      { where: 'Kitty', keys: 'Tap her to say hi · press and drag to carry her to the bed or the floor' },
+      { where: 'Kitty', keys: 'Tap her to say hi · press and drag to carry her to the bed, the window sill or the floor' },
       { where: 'Corner buttons', keys: 'Settings · Sounds (lofi, rain, nature) · Room colors (bedding, rug, curtains) · H hides everything for cozy mode · Esc closes a panel' },
     ],
     notes: 'Nothing to earn and nothing to keep up with: just a sleepy kitty keeping you company. Your choices are saved in this browser.',
     changelog: [
+      { version: '1.0.1', date: '2026-11-29', text: 'Kitty fix: she now only settles on the bed, the window sill or the floor, and jumps on and off the bed and sill instead of walking down the wall. Drop her anywhere else and she hops to the nearest cozy spot.' },
       { version: '1.0.0', date: '2026-11-27', text: 'First release! Seasons, weather, time of day, kitty coats, room colors, and lofi, rain and nature sounds.' },
     ],
     accent: 'coral', // palette token used for this game's color touches
