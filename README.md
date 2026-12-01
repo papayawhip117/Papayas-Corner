@@ -43,7 +43,7 @@ Pick a mood, find something cute, and play for a while. ♥
 | 🔍 **Browse games** | Search, category filters and sorting. Filtered pages have their own links you can share |
 | 🗂️ **Categories** | Cozy & Relaxing, Idle & Incremental, Creative & Decorating, Simulation, Cute & Casual, Puzzles |
 | 🎟️ **Game pages** | Artwork, description, how to play, a screenshot gallery, patch notes and related games |
-| 🕹️ **Play anywhere** | Games can open on their own site or play right on the page |
+| 🕹️ **Play anywhere** | Games can open on their own site |
 | 📰 **Updates** | A little news ticker and an updates timeline |
 | 💌 **Suggestion box** | Send in game ideas, bug reports or just a hello |
 | 🎨 **Pixel details** | Pixel-art decorations, a market awning, gentle hover animations |
