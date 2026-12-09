@@ -29,6 +29,7 @@ Pick a mood, find something cute, and play for a while. ♥
 
 | Game | What it is | Play |
 |---|---|---|
+| 🍓 **My Berry Best Friends** | A cozy kawaii story game about self-care and friendship. Brush, wash, style and snack with a new friend at every step, then meet everyone at the picnic. | [Play](https://my-berry-best-friends.vercel.app) · [Code](https://github.com/papayawhip117/My-Berry-Best-Friends-) |
 | 🐾 **My Cozy Market** | A lantern-lit forest market at dusk. Make a pal, shop, dress up and decorate your home in the woods. | [Play](https://my-cozy-market.vercel.app) · [Code](https://github.com/papayawhip117/Paw-Pal) |
 | 🐈 **Sleepy Kitty** | A cozy idle desktop companion. Pick your kitty's coat, the season and weather, and play lofi or rain sounds while you relax, work or study. | [Play](https://sleepy-kitty-idlegame.vercel.app) · [Code](https://github.com/papayawhip117/sleepy-kitty) |
 | ✨ *more coming soon!* | | |
