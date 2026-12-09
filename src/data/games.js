@@ -8,6 +8,42 @@
 
 export const games = [
   {
+    slug: 'my-berry-best-friends',
+    title: 'My Berry Best Friends',
+    tagline: 'A cozy kawaii story about self-care and friendship.',
+    description:
+      'A little story game about a droopy berry day and the friends who help make it sweeter. Brush your teeth, wash and style your hair, have a snack, then pick a comfy outfit in the closet. A new friend joins you at every step, and everyone meets up for a picnic where you make a keepsake picture together. No scores, no timers, just gentle acts of self-care.',
+    categories: ['cozy', 'creative', 'casual'],
+    tags: ['kawaii', 'story', 'self-care', 'dress-up', 'hair styling', 'friendship', 'picnic'],
+    status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
+    featured: true,
+    released: '2026-12-08',
+    version: '1.0.0',
+    thumbnail: '/games/my-berry-best-friends/picnic.jpg',
+    cover: '/games/my-berry-best-friends/picnic.jpg',
+    screenshots: [
+      { src: '/games/my-berry-best-friends/title.jpg', alt: 'The My Berry Best Friends start screen in a flower garden' },
+      { src: '/games/my-berry-best-friends/teeth.jpg', alt: 'Bunny joins to keep Berry company while brushing teeth' },
+      { src: '/games/my-berry-best-friends/hair.jpg', alt: 'Kitty joins at the hair spa' },
+      { src: '/games/my-berry-best-friends/closet.jpg', alt: 'Trying on outfits in the closet with Berry' },
+      { src: '/games/my-berry-best-friends/picnic.jpg', alt: 'Everyone together at the picnic' },
+      { src: '/games/my-berry-best-friends/keepsake.jpg', alt: 'A keepsake picture of the day with all the friends' },
+    ],
+    play: { type: 'external', url: 'https://my-berry-best-friends.vercel.app' },
+    controls: [
+      { where: 'Story', keys: 'Click or tap, or press Enter or Space, to read the next line' },
+      { where: 'Activities', keys: 'Click or tap to brush, wash, style and snack · every step can be gently skipped' },
+      { where: 'Closet', keys: 'Tap the arrows beside your character to try on tops and bottoms' },
+      { where: 'Keepsake', keys: 'Pick a pose and scene, then download or share your picture' },
+      { where: 'Anywhere', keys: 'Menu button in the corner · Esc closes a panel' },
+    ],
+    notes: 'Nothing to win and nothing to lose: just a sweet little day with your berry best friends.',
+    changelog: [
+      { version: '1.0.0', date: '2026-12-08', text: 'First release! Teeth, hair spa, snack time, the closet, and a picnic keepsake with Bunny, Kitty, Squirrel and Berry.' },
+    ],
+    accent: 'coral', // palette token used for this game's color touches
+  },
+  {
     slug: 'sleepy-kitty',
     title: 'Sleepy Kitty',
     tagline: 'A cozy idle desktop companion.',
@@ -16,7 +52,7 @@ export const games = [
     categories: ['cozy', 'idle'],
     tags: ['pixel art', 'kitty', 'lofi', 'rain sounds', 'seasons', 'desktop companion'],
     status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
-    featured: true,
+    featured: false,
     released: '2026-11-27',
     version: '1.0.1',
     thumbnail: '/games/sleepy-kitty/sunset.png',
@@ -50,7 +86,7 @@ export const games = [
     categories: ['cozy', 'creative', 'idle'],
     tags: ['dress-up', 'decorating', 'pixel art', 'idle coins', 'photo booth', 'chiptune'],
     status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
-    featured: true,
+    featured: false,
     released: '2026-11-19',
     version: '1.0.0',
     thumbnail: '/games/my-cozy-market/street.png',
