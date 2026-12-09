@@ -52,7 +52,7 @@ export const games = [
     categories: ['cozy', 'idle'],
     tags: ['pixel art', 'kitty', 'lofi', 'rain sounds', 'seasons', 'desktop companion'],
     status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
-    featured: true,
+    featured: false,
     released: '2026-11-27',
     version: '1.0.1',
     thumbnail: '/games/sleepy-kitty/sunset.png',
@@ -86,7 +86,7 @@ export const games = [
     categories: ['cozy', 'creative', 'idle'],
     tags: ['dress-up', 'decorating', 'pixel art', 'idle coins', 'photo booth', 'chiptune'],
     status: 'new', // 'new' | 'featured' | 'coming-soon' | 'released'
-    featured: true,
+    featured: false,
     released: '2026-11-19',
     version: '1.0.0',
     thumbnail: '/games/my-cozy-market/street.png',
